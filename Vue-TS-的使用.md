@@ -18,3 +18,12 @@ export interface App<HostElement = any> {
   _createRoot?(options: ComponentOptions): ComponentPublicInstance
 }
 ```
+
+
+```ts
+export type Plugin =
+  | (PluginInstallFunction & { install?: PluginInstallFunction })
+  | {
+      install: PluginInstallFunction
+    }
+```
