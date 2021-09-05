@@ -6,3 +6,6 @@ https://zhuanlan.zhihu.com/p/364094849
 
 钉钉通过 canvas 实现 excel 
 https://zhuanlan.zhihu.com/p/340423350
+
+让绘图轻松100倍，通过数据驱动 Canvas 绘制
+http://fabricjs.com/test/misc/itext.html
