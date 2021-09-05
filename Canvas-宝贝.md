@@ -9,3 +9,6 @@ https://zhuanlan.zhihu.com/p/340423350
 
 让绘图轻松100倍，通过数据驱动 Canvas 绘制
 http://fabricjs.com/test/misc/itext.html
+
+方正字体，拥有美：
+https://www.foundertype.com/
