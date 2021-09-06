@@ -12,3 +12,9 @@ http://fabricjs.com/test/misc/itext.html
 
 方正字体，拥有美：
 https://www.foundertype.com/
+
+白板，好玩的黑板
+https://boardos.online/
+
+Canvas 绘图库：
+https://github.com/konvajs/konva
