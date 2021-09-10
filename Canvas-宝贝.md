@@ -31,6 +31,9 @@ https://github.com/MrXujiang/h5-Dooring
 在 node 中实现 canvas 绘制：
 https://www.npmjs.com/package/skia-canvas
 
+谷歌中的 2D 渲染引擎，广泛用与移动端
+https://github.com/google/skia
+
 MDN：
 - EaselJS 使制作游戏、创作类艺术和其他侧重图形项目更容易的开源canvas库
 - Fabric.js 具有SVG解析功能的开源canvas库
