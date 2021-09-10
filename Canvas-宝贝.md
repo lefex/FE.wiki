@@ -31,7 +31,7 @@ https://github.com/MrXujiang/h5-Dooring
 在 node 中实现 canvas 绘制：
 https://www.npmjs.com/package/skia-canvas
 
-谷歌中的 2D 渲染引擎，广泛用与移动端
+谷歌中的 2D 渲染引擎，广泛用于移动端
 https://github.com/google/skia
 
 MDN：
