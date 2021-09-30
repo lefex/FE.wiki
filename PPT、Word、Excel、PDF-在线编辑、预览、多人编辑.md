@@ -6,9 +6,9 @@
 
 https://zhuanlan.zhihu.com/p/301221338
 
-开源排版引擎实现
+## 排版引擎
 
-Gecko、Blink、Trident、Webkit/Webcore
+开源排版引擎实现：Gecko、Blink、Trident、Webkit/Webcore
 
 
 ## 在线编辑
