@@ -16,3 +16,7 @@ https://zhuanlan.zhihu.com/p/301221338
 - 代码编辑器：https://codemirror.net/
 - 富文本在线编辑器（slate.js）：https://github.com/ianstormtaylor/slate
 - 富文本编辑器（draft-js）：https://github.com/facebook/draft-js
+
+## 多人在线编辑
+
+- 实现一个多人协作在线文档有哪些技术难点？https://www.zhihu.com/question/274573543
