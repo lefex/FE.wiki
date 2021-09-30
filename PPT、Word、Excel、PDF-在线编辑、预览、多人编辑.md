@@ -14,3 +14,5 @@ https://zhuanlan.zhihu.com/p/301221338
 ## 在线编辑
 
 - 代码编辑器：https://codemirror.net/
+- 富文本在线编辑器（slate.js）：https://github.com/ianstormtaylor/slate
+- 富文本编辑器（draft-js）：https://github.com/facebook/draft-js
