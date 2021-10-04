@@ -27,3 +27,13 @@ export type Plugin =
       install: PluginInstallFunction
     }
 ```
+
+```ts
+export type ResponseType =
+  | 'arraybuffer'
+  | 'blob'
+  | 'document'
+  | 'json'
+  | 'text'
+  | 'stream'
+```
