@@ -1,0 +1,2 @@
+- xss 攻击：https://github.com/cure53/DOMPurify
+- v-html 安全问题：vue-dompurify-html
