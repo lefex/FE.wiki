@@ -31,3 +31,4 @@ https://www.zhihu.com/people/xu-hai-hao/answers
 ## 开源库
 
 - https://handsontable.com/
+- html中使用 pdf：https://github.com/mozilla/pdf.js
