@@ -51,3 +51,8 @@ MDN：
 
 Canvas 绘图库：
 https://github.com/konvajs/konva
+
+理解矩阵：
+
+- https://en.wikipedia.org/wiki/Transformation_matrix#Affine_transformations
+- 苹果文档：https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/HTML-canvas-guide/MatrixTransforms/MatrixTransforms.html#//apple_ref/doc/uid/TP40010542-CH10-SW1
