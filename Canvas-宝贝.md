@@ -34,7 +34,18 @@ https://www.npmjs.com/package/skia-canvas
 谷歌中的 2D 渲染引擎，广泛用于移动端
 https://github.com/google/skia
 
-MDN：
+Canvas 绘图库：
+https://github.com/konvajs/konva
+
+理解矩阵：
+
+- https://en.wikipedia.org/wiki/Transformation_matrix#Affine_transformations
+- 苹果文档：https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/HTML-canvas-guide/MatrixTransforms/MatrixTransforms.html#//apple_ref/doc/uid/TP40010542-CH10-SW1
+
+- canvas 源码 https://github.com/WebKit/WebKit/tree/main/Source/WebCore/html/canvas
+
+MDN推荐的 Canvas 相关的库：
+
 - EaselJS 使制作游戏、创作类艺术和其他侧重图形项目更容易的开源canvas库
 - Fabric.js 具有SVG解析功能的开源canvas库
 - heatmap.js 基于 canvas的热点图的开源库
@@ -48,11 +59,3 @@ MDN：
 - Rekapi 关键帧动画库
 - Scrawl-canvas 用来创建和编辑2D图形的开源库
 - ZIM 框架为canvas上的代码创意性提供方便性、组件和可控性，包括可用性和数百个色彩缤纷的教程
-
-Canvas 绘图库：
-https://github.com/konvajs/konva
-
-理解矩阵：
-
-- https://en.wikipedia.org/wiki/Transformation_matrix#Affine_transformations
-- 苹果文档：https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/HTML-canvas-guide/MatrixTransforms/MatrixTransforms.html#//apple_ref/doc/uid/TP40010542-CH10-SW1
