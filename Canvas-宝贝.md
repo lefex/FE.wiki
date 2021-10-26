@@ -16,6 +16,9 @@ https://www.foundertype.com/
 白板，好玩的黑板
 https://boardos.online/
 
+关于 fillText 渲染文字不同浏览器对齐问题：
+https://pqina.nl/blog/cross-browser-alignment-of-the-canvas-filltext-draw-call/
+
 白板，文档绘制
 https://app.layoutdoc.com/#/docs
 
