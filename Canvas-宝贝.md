@@ -43,6 +43,9 @@ https://github.com/konvajs/konva
 一款图片在线编辑软件，超好完：
 https://pqina.nl/pintura/?ref=pqina
 
+DOM转图
+https://github.com/tsayen/dom-to-image
+
 理解矩阵：
 
 - https://en.wikipedia.org/wiki/Transformation_matrix#Affine_transformations
