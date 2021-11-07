@@ -33,3 +33,4 @@ https://www.zhihu.com/people/xu-hai-hao/answers
 - https://handsontable.com/
 - html中使用 pdf：https://github.com/mozilla/pdf.js
 - PDF数据解析 http://brendandahl.github.io/pdf.js.utils/browser/
+- 网页中展示类似PPT效果 https://github.com/hakimel/reveal.js
