@@ -53,6 +53,8 @@ https://github.com/tsayen/dom-to-image
 
 - canvas 源码 https://github.com/WebKit/WebKit/tree/main/Source/WebCore/html/canvas
 
+- antv 文档 https://www.yuque.com/antv
+
 MDN推荐的 Canvas 相关的库：
 
 - EaselJS 使制作游戏、创作类艺术和其他侧重图形项目更容易的开源canvas库
