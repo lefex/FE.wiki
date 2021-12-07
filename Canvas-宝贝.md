@@ -46,6 +46,9 @@ https://pqina.nl/pintura/?ref=pqina
 DOM转图
 https://github.com/tsayen/dom-to-image
 
+Canvas单测：
+https://juejin.cn/post/6950104058971553829
+
 理解矩阵：
 
 - https://en.wikipedia.org/wiki/Transformation_matrix#Affine_transformations
