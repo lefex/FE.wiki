@@ -30,6 +30,9 @@ https://www.zhihu.com/people/xu-hai-hao/answers
 - 为什么都说富文本编辑器是天坑？https://www.zhihu.com/question/38699645
 - 实时协同编辑的实现 https://fex.baidu.com/blog/2014/04/realtime-collaboration/
 
+## 编辑器实现原理文章
+- Notion 编辑器原理分析 https://zhuanlan.zhihu.com/p/359122473
+
 ## 开源库
 
 - https://handsontable.com/
