@@ -42,3 +42,4 @@ https://www.zhihu.com/people/xu-hai-hao/answers
 - 网页中展示类似PPT效果 https://github.com/hakimel/reveal.js
 - PPT 实现 https://mp.weixin.qq.com/s/ISa2w2D3mY3wokSJx4vRNw
 - dnd-kit 轻松实现拖拽效果 https://github.com/clauderic/dnd-kit
+- 国内低代码平台 https://github.com/taowen/awesome-lowcode
