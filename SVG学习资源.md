@@ -1,0 +1,1 @@
+高性能的svg渲染器：https://github.com/yisibl/resvg-js
