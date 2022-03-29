@@ -3,3 +3,5 @@ Welcome to the FE wiki!
 低代码：https://github.com/alibaba/lowcode-engine
 
 前端各种特效：https://github.com/yangxi0126/javaScript
+
+好看的 slider：https://github.com/slidevjs/slidev
