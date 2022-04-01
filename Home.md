@@ -5,3 +5,5 @@ Welcome to the FE wiki!
 前端各种特效：https://github.com/yangxi0126/javaScript
 
 好看的 slider：https://github.com/slidevjs/slidev
+
+PDF生成：https://github.com/parallax/jsPDF
