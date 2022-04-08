@@ -10,3 +10,6 @@ PDF生成：https://github.com/parallax/jsPDF
 
 ## Node
 node监控 https://github.com/hyj1991/easy-monitor
+
+## 游戏
+游戏引擎：https://github.com/playcanvas
