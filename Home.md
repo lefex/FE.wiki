@@ -14,5 +14,8 @@ node监控 https://github.com/hyj1991/easy-monitor
 ## 游戏
 游戏引擎：https://github.com/playcanvas
 
+## 富文本编辑器
+lexical：https://lexical-playground.vercel.app/
+
 ## 英语
 背单词：https://github.com/Kaiyiwing/qwerty-learner
