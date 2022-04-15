@@ -20,6 +20,9 @@ node监控 https://github.com/hyj1991/easy-monitor
 ## [编辑器](https://github.com/lefex/FE/wiki/PPT%E3%80%81Word%E3%80%81Excel%E3%80%81PDF-%E5%9C%A8%E7%BA%BF%E7%BC%96%E8%BE%91%E3%80%81%E9%A2%84%E8%A7%88%E3%80%81%E5%A4%9A%E4%BA%BA%E7%BC%96%E8%BE%91)
 lexical：https://lexical-playground.vercel.app/
 
+## 浏览器插件
+如何替代浏览器默认的插件：https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file
+
 ## 有趣的东西
 控制台中直接安装包：https://github.com/pd4d10/console-importer
 
