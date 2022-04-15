@@ -17,5 +17,8 @@ node监控 https://github.com/hyj1991/easy-monitor
 ## 富文本编辑器
 lexical：https://lexical-playground.vercel.app/
 
+## 有趣的东西
+控制台中直接安装包：https://github.com/pd4d10/console-importer
+
 ## 英语
 背单词：https://github.com/Kaiyiwing/qwerty-learner
