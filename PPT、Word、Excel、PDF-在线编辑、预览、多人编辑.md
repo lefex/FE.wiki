@@ -33,6 +33,7 @@ https://www.zhihu.com/people/xu-hai-hao/answers
 
 ## 编辑器实现原理文章
 - Notion 编辑器原理分析 https://zhuanlan.zhihu.com/p/359122473
+- wangEditor编辑器作者：https://juejin.cn/user/1714893868765373/posts
 
 ## 开源库
 
