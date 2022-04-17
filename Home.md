@@ -20,6 +20,10 @@
 ## 编辑器
 - [编辑器宝贝](https://github.com/lefex/FE/wiki/PPT%E3%80%81Word%E3%80%81Excel%E3%80%81PDF-%E5%9C%A8%E7%BA%BF%E7%BC%96%E8%BE%91%E3%80%81%E9%A2%84%E8%A7%88%E3%80%81%E5%A4%9A%E4%BA%BA%E7%BC%96%E8%BE%91)
 - [facebook 开源的编辑器 lexical](https://lexical-playground.vercel.app/)
+- [富文本编辑器的技术演进之路](https://developer.aliyun.com/article/712971)
+- [Draft.js 在知乎的实践](https://zhuanlan.zhihu.com/p/24951621)
+- [富⽂文本编辑器器的技术演进-罗龙浩](chrome-extension://ikhdkkncnoglghljlkmcimlnlhkeamad/pdf-viewer/web/viewer.html?file=https%3A%2F%2Fstatic001.geekbang.org%2Fcon%2F44%2Fpdf%2F3673881710%2Ffile%2F%25E5%25AF%258C%25E6%2596%2587%25E6%259C%25AC%25E7%25BC%2596%25E8%25BE%2591%25E5%2599%25A8%25E7%259A%2584%25E6%258A%2580%25E6%259C%25AF%25E6%25BC%2594%25E8%25BF%259B-%25E7%25BD%2597%25E9%25BE%2599%25E6%25B5%25A9.pdf#=&zoom=60)
+- [vscode编辑器](https://samueleresca.net/get-down-into-visual-studio-code/)
 
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
