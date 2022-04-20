@@ -27,6 +27,7 @@
 
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
+- 查看插件源码 mac：/Library/Application Support/Google/Chrome/Default/Extensions
 
 ## Web Component
 - [MDN](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
