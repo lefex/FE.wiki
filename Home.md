@@ -37,6 +37,7 @@
 
 ## 有趣的东西
 - [控制台中直接安装包](https://github.com/pd4d10/console-importer)
+- [UUID生成唯一的ID](https://github.com/uuidjs/uuid)
 
 ## 英语
 - [背单词](https://github.com/Kaiyiwing/qwerty-learner)
