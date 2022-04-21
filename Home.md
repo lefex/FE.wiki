@@ -25,6 +25,7 @@
 - [Draft.js 在知乎的实践](https://zhuanlan.zhihu.com/p/24951621)
 - [富⽂文本编辑器器的技术演进-罗龙浩](chrome-extension://ikhdkkncnoglghljlkmcimlnlhkeamad/pdf-viewer/web/viewer.html?file=https%3A%2F%2Fstatic001.geekbang.org%2Fcon%2F44%2Fpdf%2F3673881710%2Ffile%2F%25E5%25AF%258C%25E6%2596%2587%25E6%259C%25AC%25E7%25BC%2596%25E8%25BE%2591%25E5%2599%25A8%25E7%259A%2584%25E6%258A%2580%25E6%259C%25AF%25E6%25BC%2594%25E8%25BF%259B-%25E7%25BD%2597%25E9%25BE%2599%25E6%25B5%25A9.pdf#=&zoom=60)
 - [vscode编辑器](https://samueleresca.net/get-down-into-visual-studio-code/)
+- [Quill.js作者](https://medium.com/@jhchen)
 
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
