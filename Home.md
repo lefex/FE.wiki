@@ -39,5 +39,8 @@
 - [控制台中直接安装包](https://github.com/pd4d10/console-importer)
 - [UUID生成唯一的ID](https://github.com/uuidjs/uuid)
 
+## SVG
+- [Snap.svg](https://github.com/adobe-webplatform/Snap.svg)
+
 ## 英语
 - [背单词](https://github.com/Kaiyiwing/qwerty-learner)
