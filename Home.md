@@ -45,6 +45,7 @@
 ## 有趣的东西
 - [控制台中直接安装包](https://github.com/pd4d10/console-importer)
 - [UUID生成唯一的ID](https://github.com/uuidjs/uuid)
+- [前端各种资源](https://github.com/jobbole/awesome-javascript-cn)
 
 ## SVG
 - [Snap.svg](https://github.com/adobe-webplatform/Snap.svg)
