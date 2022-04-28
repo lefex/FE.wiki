@@ -1,7 +1,11 @@
 这个Wiki是我平时收集的一些前端解决方案专题。
 
+
 ## Web3
 - [Unidata 统一处理数据](https://github.com/DIYgod/Unidata)
+
+## web worker
+- [Web Worker on MDN](https://developer.mozilla.org/en-US/docs/Web/API/Worker)
 
 ## 低代码
 - [lowcode engine](https://github.com/alibaba/lowcode-engine)
@@ -44,6 +48,9 @@
 - [React](https://reactjs.org/)
 - [Vue](https://v3.cn.vuejs.org/guide/introduction.html)
 - [svelte](https://github.com/sveltejs/svelte)
+
+## 图形
+- [WebGPU](https://web.dev/gpu/)
 
 ## 有趣的东西
 - [控制台中直接安装包](https://github.com/pd4d10/console-importer)
