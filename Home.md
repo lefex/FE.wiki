@@ -67,5 +67,12 @@
 ## SVG
 - [Snap.svg](https://github.com/adobe-webplatform/Snap.svg)
 
+## UI组件库
+- [Naive UI(Vue 3)](https://www.naiveui.com/zh-CN/light)
+- [One UI (VEUI ，支持 Vue 2)](https://veui.dev/)
+- [Carbon (全栈)](https://carbondesignsystem.com/)
+- [Vuetify (Vue2)](https://vuetifyjs.com/)
+- [material-ui-vue](https://materializecss.com/badges.html)
+
 ## 英语
 - [背单词](https://github.com/Kaiyiwing/qwerty-learner)
