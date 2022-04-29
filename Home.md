@@ -60,6 +60,7 @@
 ## 有趣的东西
 - [控制台中直接安装包](https://github.com/pd4d10/console-importer)
 - [UUID生成唯一的ID](https://github.com/uuidjs/uuid)
+- [生成唯一的id nanoid](https://github.com/ai/nanoid)
 - [前端各种资源](https://github.com/jobbole/awesome-javascript-cn)
 - [Web Dev For Beginners](https://github.com/microsoft/Web-Dev-For-Beginners)
 - [几千个图标供你使用](https://icones.js.org/)
