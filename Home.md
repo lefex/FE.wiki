@@ -74,5 +74,8 @@
 - [Vuetify (Vue2)](https://vuetifyjs.com/)
 - [material-ui-vue](https://materializecss.com/badges.html)
 
+## 工程化
+- [深入浅出webpack电子书](https://github.com/gwuhaolin/dive-into-webpack)
+
 ## 英语
 - [背单词](https://github.com/Kaiyiwing/qwerty-learner)
