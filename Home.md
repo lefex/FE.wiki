@@ -67,6 +67,7 @@
 - [前端各种资源](https://github.com/jobbole/awesome-javascript-cn)
 - [Web Dev For Beginners](https://github.com/microsoft/Web-Dev-For-Beginners)
 - [几千个图标供你使用](https://icones.js.org/)
+- [一位大牛分享的PPT](https://github.com/rfyiamcool/share_ppt)
 
 ## SVG
 - [Snap.svg](https://github.com/adobe-webplatform/Snap.svg)
