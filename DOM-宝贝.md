@@ -9,3 +9,5 @@
 [尝试使用JS IntersectionObserver让标题和导航联动](https://www.zhangxinxu.com/wordpress/2020/12/js-intersectionobserver-nav/)
 
 监听 DOM 变化：MutationObserver
+
+[合成事件，可主动触发](https://developer.mozilla.org/en-US/docs/Web/Events/Creating_and_triggering_events)
