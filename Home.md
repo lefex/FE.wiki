@@ -1,5 +1,8 @@
 这个Wiki是我平时收集的一些前端解决方案专题。
 
+## 动态化表单
+- [formily alibaba](https://github.com/alibaba/formily)
+
 ## CSS
 - [css-tricks学习CSS的法宝](https://css-tricks.com/)
 
