@@ -76,6 +76,7 @@
 - [几千个图标供你使用](https://icones.js.org/)
 - [一位大牛分享的PPT](https://github.com/rfyiamcool/share_ppt)
 - [独立开发者](https://github.com/easychen/lean-side-bussiness)
+- [生成动物图书封面](https://github.com/nanmu42/orly)
 
 ## SVG
 - [Snap.svg](https://github.com/adobe-webplatform/Snap.svg)
