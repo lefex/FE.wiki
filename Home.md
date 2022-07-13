@@ -20,6 +20,7 @@
 
 ## 动画特效
 - [前端各种特效](https://github.com/yangxi0126/javaScript)
+- [动画库](https://github.com/juliangarnier/anime)
 
 ## 在线文档ppt、word、excel
 
