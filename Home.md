@@ -45,6 +45,7 @@
 - [Quill.js作者](https://medium.com/@jhchen)
 - [etherpad实时文档编辑器](https://github.com/ether/etherpad-lite)
 - [katex公式](https://katex.org/docs/supported.html)
+- [codehike代码所见所得](https://github.com/code-hike/codehike)
 
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
