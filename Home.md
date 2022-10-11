@@ -81,6 +81,7 @@
 - [独立开发者](https://github.com/easychen/lean-side-bussiness)
 - [生成动物图书封面](https://github.com/nanmu42/orly)
 - [100days图形 正方形](https://github.com/antfu/100)
+- [在线终端shell](https://github.com/xtermjs/xterm.js)
 
 ## SVG
 - [Snap.svg](https://github.com/adobe-webplatform/Snap.svg)
