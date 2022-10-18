@@ -105,6 +105,7 @@
 
 ## Vue好用的东西
 - [vueuse好多工具函数](https://github.com/vueuse/vueuse)
+- [code-for-vue-3-book Vue3涉及与实现代码](https://github.com/HcySunYang/code-for-vue-3-book)
 
 ## React好用的东西
 
