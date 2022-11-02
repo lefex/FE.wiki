@@ -82,6 +82,8 @@
 - [生成动物图书封面](https://github.com/nanmu42/orly)
 - [100days图形 正方形](https://github.com/antfu/100)
 - [在线终端shell](https://github.com/xtermjs/xterm.js)
+- [浏览器中的node环境 webcontainer](https://github.com/stackblitz/webcontainer-core#getting-involved)
+
 
 ## SVG
 - [Snap.svg](https://github.com/adobe-webplatform/Snap.svg)
