@@ -128,3 +128,6 @@
 
 ## DOM
 - [Node中操作DOM](https://github.com/jsdom/jsdom)
+
+## 独立开发者必备技能
+- [app logo制作](https://icon.ray.so/?icon=book)
