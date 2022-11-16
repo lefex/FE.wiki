@@ -84,6 +84,7 @@
 - [在线终端shell](https://github.com/xtermjs/xterm.js)
 - [浏览器中的node环境 webcontainer](https://github.com/stackblitz/webcontainer-core#getting-involved)
 - [一架钢琴](https://github.com/AutoPiano/AutoPiano)
+- [vuera vue中使用react，react中使用vue](https://github.com/akxcv/vuera)
 
 
 ## SVG
