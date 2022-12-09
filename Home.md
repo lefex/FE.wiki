@@ -26,10 +26,11 @@
 - [前端各种特效](https://github.com/yangxi0126/javaScript)
 - [动画库](https://github.com/juliangarnier/anime)
 
-## 在线文档ppt、word、excel
+## 在线文档
 
 - [PDF生成](https://github.com/parallax/jsPDF)
 - [好看的 slider（在线PPT）](https://github.com/slidevjs/slidev)
+- [epub](https://github.com/futurepress/epub.js/)
 
 ## Node
 - [node监控](https://github.com/hyj1991/easy-monitor)
@@ -114,7 +115,7 @@
 
 ## Vue好用的东西
 - [vueuse好多工具函数](https://github.com/vueuse/vueuse)
-- [code-for-vue-3-book Vue3涉及与实现代码](https://github.com/HcySunYang/code-for-vue-3-book)
+- [code-for-vue-3-book Vue3设计与实现代码](https://github.com/HcySunYang/code-for-vue-3-book)
 
 ## React好用的东西
 - [渲染json](https://github.com/mac-s-g/react-json-view)
