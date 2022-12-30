@@ -140,3 +140,6 @@
 
 ## 独立开发者必备技能
 - [app logo制作](https://icon.ray.so/?icon=book)
+
+## 开源库
+- [https://github.com/eligrey/FileSaver.js](https://github.com/eligrey/FileSaver.js)
