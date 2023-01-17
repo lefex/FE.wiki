@@ -3,6 +3,13 @@
 ## 代码规范
 - [ecomfe](https://github.com/ecomfe/spec)
 
+## TS
+- [type-challenges](https://github.com/type-challenges/type-challenges)
+- [type-challenges学习](https://github.com/Rain120/ts-playground)
+- [TS tip](https://www.yuque.com/arvinxx-fe/typescript/0440e7d0-56dd-4d36-8abf-a4b00ab7d8cb)
+- [TypeScript Deep Dive 开源电子书](https://basarat.gitbook.io/typescript/)
+- [The TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
+
 ## 动态化表单
 - [formily alibaba](https://github.com/alibaba/formily)
 
