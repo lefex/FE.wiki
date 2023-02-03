@@ -150,3 +150,6 @@
 
 ## 开源库
 - [https://github.com/eligrey/FileSaver.js](https://github.com/eligrey/FileSaver.js)
+
+## 浏览器中执行脚本语言
+- [浏览器中执行Python](https://pyodide.org/en/stable/index.html)
