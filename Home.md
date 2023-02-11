@@ -102,6 +102,7 @@
 
 ## SVG
 - [Snap.svg](https://github.com/adobe-webplatform/Snap.svg)
+- [svg-path-editor](https://github.com/Yqnn/svg-path-editor)
 
 ## UI组件库
 - [Naive UI(Vue 3)](https://www.naiveui.com/zh-CN/light)
