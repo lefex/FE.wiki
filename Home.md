@@ -59,6 +59,7 @@
 - [katex公式](https://katex.org/docs/supported.html)
 - [codehike代码所见所得](https://github.com/code-hike/codehike)
 - [多人协同 sharedb](https://github.com/share/sharedb)
+- [calibre文档格式转换](https://github.com/kovidgoyal/calibre)
 
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
