@@ -99,6 +99,7 @@
 - [一架钢琴](https://github.com/AutoPiano/AutoPiano)
 - [vuera vue中使用react，react中使用vue](https://github.com/akxcv/vuera)
 - [使输出更漂亮](https://github.com/unjs/consola)
+- [picocolors输出带有颜色的日志](https://github.com/alexeyraspopov/picocolors#readme)
 
 
 ## SVG
