@@ -118,6 +118,7 @@
 
 ## 英语
 - [背单词](https://github.com/Kaiyiwing/qwerty-learner)
+- [计算机英语](https://github.com/pwstrick/daily/blob/master/book/computer/2.md)
 
 ## 流程图，脑图
 - [react-flow](https://github.com/wbkd/react-flow)
