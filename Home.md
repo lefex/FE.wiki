@@ -165,3 +165,6 @@
 
 ## 图书
 - [JavaScript-The-Definitive-Guide-7th-zh](https://github.com/ten-ltw/JavaScript-The-Definitive-Guide-7th-zh)
+
+## AIGC
+- [画图 Midjournay](https://discord.com/channels/662267976984297473/1038329663187062804)
