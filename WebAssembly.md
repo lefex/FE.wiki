@@ -2,3 +2,4 @@
 
 - 官网：https://webassembly.org/
 - MDN: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly
+- A TypeScript-like language for WebAssembly. https://github.com/AssemblyScript/assemblyscript
