@@ -45,3 +45,5 @@ https://www.zhihu.com/people/xu-hai-hao/answers
 - dnd-kit 轻松实现拖拽效果 https://github.com/clauderic/dnd-kit
 - 国内低代码平台 https://github.com/taowen/awesome-lowcode
 - vue 表格 https://github.com/x-extends/vxe-table
+- 使用canvas实现编辑器 https://github.com/grassator/canvas-text-editor-tutorial
+- canvas-editor
