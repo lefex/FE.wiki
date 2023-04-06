@@ -167,5 +167,6 @@
 ## 图书
 - [JavaScript-The-Definitive-Guide-7th-zh](https://github.com/ten-ltw/JavaScript-The-Definitive-Guide-7th-zh)
 
-## AIGC
+## AI
 - [画图 Midjournay](https://discord.com/channels/662267976984297473/1038329663187062804)
+- [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
