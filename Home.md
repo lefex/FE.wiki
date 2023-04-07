@@ -170,3 +170,4 @@
 ## AI
 - [画图 Midjournay](https://discord.com/channels/662267976984297473/1038329663187062804)
 - [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
+- [3D模型](https://app.spline.design/home)
