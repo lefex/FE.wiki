@@ -24,6 +24,7 @@ https://www.zhihu.com/people/xu-hai-hao/answers
 - 富文本编辑器（draft-js）：https://github.com/facebook/draft-js
 - contenteditable is bad：https://medium.engineering/why-contenteditable-is-terrible-122d8a40e480
 - quill 编辑器
+- tinymce不限制框架 https://github.com/tinymce/tinymce
 
 ## 多人在线编辑
 
