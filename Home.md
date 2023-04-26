@@ -102,6 +102,7 @@
 - [使输出更漂亮](https://github.com/unjs/consola)
 - [picocolors输出带有颜色的日志](https://github.com/alexeyraspopov/picocolors#readme)
 - [切换hosts](https://github.com/oldj/SwitchHosts)
+- [hover-effect 图片hover后动效](https://github.com/robin-dela/hover-effect)
 
 
 ## SVG
