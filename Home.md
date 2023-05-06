@@ -145,6 +145,7 @@
 ## 数据库
 - [TablePlus数据库工具](https://github.com/TablePlus/TablePlus)
 - [sql-formatter 格式化](https://github.com/sql-formatter-org/sql-formatter)
+- [Dexie indexDB封装](https://github.com/dexie/Dexie.js)
 
 ## nginx
 
