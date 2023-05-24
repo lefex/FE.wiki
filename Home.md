@@ -178,3 +178,6 @@
 - [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
 - [3D模型](https://app.spline.design/home)
 - [blender](https://www.blender.org/)
+
+## 数学
+- [数学乐](https://www.mathsisfun.com/numbers/addition.html)
