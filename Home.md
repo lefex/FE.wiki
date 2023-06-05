@@ -61,6 +61,7 @@
 - [多人协同 sharedb](https://github.com/share/sharedb)
 - [calibre文档格式转换](https://github.com/kovidgoyal/calibre)
 - [使用canvas实现的编辑器](https://github.com/Hufe921/canvas-editor)
+- [生成docx](https://github.com/dolanmiu/docx)
 
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
