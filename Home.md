@@ -178,6 +178,7 @@
 - [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
 - [3D模型](https://app.spline.design/home)
 - [blender](https://www.blender.org/)
+- [localGPT能在本地跑的模型](https://github.com/PromtEngineer/localGPT)
 
 ## 数学
 - [数学乐](https://www.mathsisfun.com/numbers/addition.html)
