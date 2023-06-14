@@ -64,6 +64,7 @@
 - [生成docx](https://github.com/dolanmiu/docx)
 - [exceljs](https://github.com/exceljs/exceljs)
 - [textbus 国内，非contentable实现](https://github.com/textbus/textbus)
+- [slate编辑器协同编辑](https://github.com/cudr/slate-collaborative)
 
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
