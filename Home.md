@@ -71,6 +71,10 @@
 - [blocksuite](https://github.com/toeverything/blocksuite)：Content editing tech stack for the web - BlockSuite is a toolkit for building collaborative editors and applications.
 - [多维表格](https://github.com/vikadata/awesome-vikadata)
 
+## ProseMirror
+- [prosemirror-render-node-as-react-component](https://gearheart.io/articles/prosemirror-render-node-as-react-component/)
+- [prosemirror-cookbook](https://github.com/PierBover/prosemirror-cookbook)
+
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
 - 查看插件源码 mac：/Library/Application Support/Google/Chrome/Default/Extensions
