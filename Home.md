@@ -71,6 +71,7 @@
 - [blocksuite](https://github.com/toeverything/blocksuite)：Content editing tech stack for the web - BlockSuite is a toolkit for building collaborative editors and applications.
 - [多维表格](https://github.com/vikadata/awesome-vikadata)
 - [enhanced-editing-with-input-events](https://webkit.org/blog/7358/enhanced-editing-with-input-events/)
+- [slate系列](https://yasinchan.com/post/about-slate.html)
 
 ## ProseMirror
 - [prosemirror-render-node-as-react-component](https://gearheart.io/articles/prosemirror-render-node-as-react-component/)
