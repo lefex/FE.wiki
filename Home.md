@@ -72,6 +72,7 @@
 - [多维表格](https://github.com/vikadata/awesome-vikadata)
 - [enhanced-editing-with-input-events](https://webkit.org/blog/7358/enhanced-editing-with-input-events/)
 - [slate系列](https://yasinchan.com/post/about-slate.html)
+- [editable不依赖contenteditable](https://github.com/editablejs/editable)
 
 ## ProseMirror
 - [prosemirror-render-node-as-react-component](https://gearheart.io/articles/prosemirror-render-node-as-react-component/)
