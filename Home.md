@@ -73,6 +73,7 @@
 - [enhanced-editing-with-input-events](https://webkit.org/blog/7358/enhanced-editing-with-input-events/)
 - [slate系列](https://yasinchan.com/post/about-slate.html)
 - [editable不依赖contenteditable](https://github.com/editablejs/editable)
+- [using-html-contenteditable](https://www.tiny.cloud/blog/using-html-contenteditable/)
 
 ## ProseMirror
 - [prosemirror-render-node-as-react-component](https://gearheart.io/articles/prosemirror-render-node-as-react-component/)
