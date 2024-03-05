@@ -74,6 +74,7 @@
 - [slate系列](https://yasinchan.com/post/about-slate.html)
 - [editable不依赖contenteditable](https://github.com/editablejs/editable)
 - [using-html-contenteditable](https://www.tiny.cloud/blog/using-html-contenteditable/)
+- [contenteditable各端浏览器的差异](https://github.com/guardian/scribe/blob/master/BROWSERINCONSISTENCIES.md)
 
 ## ProseMirror
 - [prosemirror-render-node-as-react-component](https://gearheart.io/articles/prosemirror-render-node-as-react-component/)
