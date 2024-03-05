@@ -75,6 +75,7 @@
 - [editable不依赖contenteditable](https://github.com/editablejs/editable)
 - [using-html-contenteditable](https://www.tiny.cloud/blog/using-html-contenteditable/)
 - [contenteditable各端浏览器的差异](https://github.com/guardian/scribe/blob/master/BROWSERINCONSISTENCIES.md)
+- [ContentEditable-The-Good-the-Bad-and-the-Ugly](https://ckeditor.com/blog/ContentEditable-The-Good-the-Bad-and-the-Ugly/)
 
 ## ProseMirror
 - [prosemirror-render-node-as-react-component](https://gearheart.io/articles/prosemirror-render-node-as-react-component/)
