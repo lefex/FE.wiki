@@ -1,5 +1,8 @@
 这个Wiki是我平时收集的一些前端解决方案专题。
 
+## JS
+- [javascript20年翻译](https://github.com/doodlewind/jshistory-cn/tree/master)
+
 ## 代码规范
 - [ecomfe](https://github.com/ecomfe/spec)
 
