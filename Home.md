@@ -203,7 +203,7 @@
 - [3D模型](https://app.spline.design/home)
 - [blender](https://www.blender.org/)
 - [localGPT能在本地跑的模型](https://github.com/PromtEngineer/localGPT)
-- 生成图片的模型： Dall-E-3, stable diffusion, replicate, midjourney, CogView-3, vision
+- 生成图片的模型： Dall-E-3, [stable-diffusion](https://github.com/CompVis/stable-diffusion), replicate, midjourney, CogView-3, vision
 
 ## 数学
 - [数学乐](https://www.mathsisfun.com/numbers/addition.html)
