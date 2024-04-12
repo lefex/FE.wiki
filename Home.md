@@ -143,6 +143,7 @@
 
 ## 工程化
 - [深入浅出webpack电子书](https://github.com/gwuhaolin/dive-into-webpack)
+- [tsup打包你的ts代码](https://github.com/egoist/tsup)
 
 ## 英语
 - [背单词](https://github.com/Kaiyiwing/qwerty-learner)
