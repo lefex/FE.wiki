@@ -181,6 +181,7 @@
 ## DOM
 - [Node中操作DOM](https://github.com/jsdom/jsdom)
 - [node html 解析](https://github.com/inikulin/parse5)
+- [pragmatic-drag-and-drop](https://github.com/atlassian/pragmatic-drag-and-drop)
 
 ## 独立开发者必备技能
 - [app logo制作](https://icon.ray.so/?icon=book)
