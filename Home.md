@@ -81,9 +81,11 @@
 - [ContentEditable-The-Good-the-Bad-and-the-Ugly](https://ckeditor.com/blog/ContentEditable-The-Good-the-Bad-and-the-Ugly/)
 - [notion like block editor](https://github.com/vincentdchan/blocky-editor)
 
+
 ## ProseMirror
 - [prosemirror-render-node-as-react-component](https://gearheart.io/articles/prosemirror-render-node-as-react-component/)
 - [prosemirror-cookbook](https://github.com/PierBover/prosemirror-cookbook)
+- [Stacks-Editor 基于ProseMirror搞得](https://github.com/StackExchange/Stacks-Editor)
 
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
