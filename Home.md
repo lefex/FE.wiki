@@ -130,6 +130,7 @@
 - [切换hosts](https://github.com/oldj/SwitchHosts)
 - [hover-effect 图片hover后动效](https://github.com/robin-dela/hover-effect)
 - [htmlparser2](https://github.com/fb55/htmlparser2)
+- [scroll-alignment 滚动到正确的位置](https://scroll-into-view.dev/#scroll-alignment)
 
 
 ## SVG
