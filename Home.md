@@ -84,6 +84,7 @@
 ## 编辑器UI组件
 - [react-color-palette](https://github.com/Wondermarin/react-color-palette)
 - [react-color](https://github.com/casesandberg/react-color)
+- [codemirror主题](https://thememirror.net/)
 
 
 ## ProseMirror
