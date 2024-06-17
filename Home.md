@@ -81,6 +81,9 @@
 - [ContentEditable-The-Good-the-Bad-and-the-Ugly](https://ckeditor.com/blog/ContentEditable-The-Good-the-Bad-and-the-Ugly/)
 - [notion like block editor](https://github.com/vincentdchan/blocky-editor)
 
+## 编辑器UI组件
+- [react-color-palette](https://github.com/Wondermarin/react-color-palette)
+
 
 ## ProseMirror
 - [prosemirror-render-node-as-react-component](https://gearheart.io/articles/prosemirror-render-node-as-react-component/)
