@@ -80,6 +80,7 @@
 - [contenteditable各端浏览器的差异](https://github.com/guardian/scribe/blob/master/BROWSERINCONSISTENCIES.md)
 - [ContentEditable-The-Good-the-Bad-and-the-Ugly](https://ckeditor.com/blog/ContentEditable-The-Good-the-Bad-and-the-Ugly/)
 - [notion like block editor](https://github.com/vincentdchan/blocky-editor)
+- [Slate编辑器](https://github.com/WindrunnerMax/DocEditor)
 
 ## 编辑器UI组件
 - [react-color-palette](https://github.com/Wondermarin/react-color-palette)
