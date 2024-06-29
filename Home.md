@@ -93,6 +93,7 @@
 - [prosemirror-cookbook](https://github.com/PierBover/prosemirror-cookbook)
 - [Stacks-Editor 基于ProseMirror搞得](https://github.com/StackExchange/Stacks-Editor)
 - [umodoc](https://github.com/umodoc)
+- [editorjs](https://github.com/codex-team/editor.js)
 
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
