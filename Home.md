@@ -35,6 +35,7 @@
 ## 动画特效
 - [前端各种特效](https://github.com/yangxi0126/javaScript)
 - [动画库](https://github.com/juliangarnier/anime)
+- [matter-js 物理动效](https://github.com/liabru/matter-js)
 
 ## 在线文档
 
