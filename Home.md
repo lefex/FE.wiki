@@ -82,6 +82,7 @@
 - [notion like block editor](https://github.com/vincentdchan/blocky-editor)
 - [Slate编辑器](https://github.com/WindrunnerMax/DocEditor)
 - [prism-code-editor 代码编辑器](https://github.com/FIameCaster/prism-code-editor)
+- [roosterjs微软开源的编辑器](https://github.com/microsoft/roosterjs)
 
 ## 编辑器UI组件
 - [react-color-palette](https://github.com/Wondermarin/react-color-palette)
