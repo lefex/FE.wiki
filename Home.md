@@ -98,6 +98,7 @@
 - [umodoc](https://github.com/umodoc)
 - [editorjs](https://github.com/codex-team/editor.js)
 - [CassieEditor实现了分页能力](https://github.com/Cassielxd/CassieEditor)
+- [prosemirror-pagination实现了分页能力](https://github.com/todorstoev/prosemirror-pagination)
 
 ## 浏览器插件
 - [如何替代浏览器默认的插件](https://stackoverflow.com/questions/27770677/chrome-extension-how-to-show-custom-ui-for-a-pdf-file)
