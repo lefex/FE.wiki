@@ -171,6 +171,7 @@
 - [tldraw一个画图工具](https://github.com/tldraw/tldraw)
 - [kity矢量图](https://github.com/fex-team/kity)
 - [mermaid 代码生成流程图](https://github.com/mermaid-js)
+- [dgmjs智能shape，无限画布](https://github.com/dgmjs/dgmjs)
 
 ## Vue好用的东西
 - [vueuse好多工具函数](https://github.com/vueuse/vueuse)
