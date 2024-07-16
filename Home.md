@@ -145,7 +145,7 @@
 - [htmlparser2](https://github.com/fb55/htmlparser2)
 - [scroll-alignment 滚动到正确的位置](https://scroll-into-view.dev/#scroll-alignment)
 - [JsonTree](https://github.com/williamtroup/JsonTree.js)
-
+- [React Glow：为组件添加指针跟踪发光效果](https://react.statuscode.com/link/156012/web)
 
 ## SVG
 - [Snap.svg](https://github.com/adobe-webplatform/Snap.svg)
