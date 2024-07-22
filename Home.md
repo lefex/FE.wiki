@@ -89,6 +89,7 @@
 - [react-color-palette](https://github.com/Wondermarin/react-color-palette)
 - [react-color](https://github.com/casesandberg/react-color)
 - [codemirror主题](https://thememirror.net/)
+- [emoji-mart 表情组件](https://github.com/missive/emoji-mart)
 
 
 ## ProseMirror
