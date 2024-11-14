@@ -123,6 +123,7 @@
 - [antvis 阿里](https://github.com/antvis)
 - [jsonvisio 把json数据以图的形式展示](https://github.com/AykutSarac/jsonvisio.com)
 - [可以预览json内容](https://github.com/jsonhero-io/jsonhero-web)
+- [无限画布教程](https://github.com/xiaoiver/infinite-canvas-tutorial)
 
 ## 有趣的东西
 - [控制台中直接安装包](https://github.com/pd4d10/console-importer)
