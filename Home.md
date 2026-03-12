@@ -1,5 +1,10 @@
 这个Wiki是我平时收集的一些前端解决方案专题。
 
+## Learn AI
+
+- [12-factor-agents](https://github.com/humanlayer/12-factor-agents)
+如何把“LLM/Agent”从 demo 级别（70–80% 能用）提升到“可交付给生产客户”的可靠软件。
+
 ## JS
 - [javascript20年翻译](https://github.com/doodlewind/jshistory-cn/tree/master)
 
