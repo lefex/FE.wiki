@@ -5,6 +5,7 @@
 - [12-factor-agents](https://github.com/humanlayer/12-factor-agents)
 如何把“LLM/Agent”从 demo 级别（70–80% 能用）提升到“可交付给生产客户”的可靠软件。
 - [python-openxml docx 生成](https://github.com/python-openxml)
+- [excelize About Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets](https://github.com/qax-os/excelize)
 
 ## JS
 - [javascript20年翻译](https://github.com/doodlewind/jshistory-cn/tree/master)
