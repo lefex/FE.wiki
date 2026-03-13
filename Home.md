@@ -6,6 +6,7 @@
 如何把“LLM/Agent”从 demo 级别（70–80% 能用）提升到“可交付给生产客户”的可靠软件。
 - [python-openxml docx 生成](https://github.com/python-openxml)
 - [excelize About Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets](https://github.com/qax-os/excelize)
+- [xmlschema-1](https://www.w3.org/TR/xmlschema-1/)
 
 ## JS
 - [javascript20年翻译](https://github.com/doodlewind/jshistory-cn/tree/master)
