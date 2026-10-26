@@ -240,6 +240,7 @@
 
 ## 数学
 - [数学乐](https://www.mathsisfun.com/numbers/addition.html)
+- [3b1b](https://github.com/3b1b/manim)
 
 ## 测试
 - [playwright](https://github.com/microsoft/playwright)
